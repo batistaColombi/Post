@@ -9,8 +9,12 @@ class PostRepository {
         val response = RetrofitInstance.api.getPosts()
 
         if (response.isSuccessful && response.body() != null) {
-            return response.body()!!.posts.map {
-                Post(it.title, "User ID: ${it.userId}")
+            val listaDaApi = response.body()!!.posts
+
+            return listaDaApi.map { postApi ->
+                Post(postApi.title,
+                    "ID do Autor: ${postApi.userId}"
+                )
             }
         }
 
