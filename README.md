@@ -8,7 +8,9 @@ Aqui estão as telas principais do aplicativo:
 
 | Tela Inicial | Feed de Postagens |
 |:---:|:---:|
-| ![Tela Inicial](https://github.com/user-attachments/assets/757a3e74-2795-46f3-a1f9-86927906969b) | ![Feed de Postagens](https://github.com/user-attachments/assets/1997d91e-362c-473d-82d2-8f553974f179) |
+| ![Tela Inicial] <img width="482" height="857" alt="Captura de tela 2026-07-13 093534" src="https://github.com/user-attachments/assets/76203457-cd41-43cd-8f89-ba2f82b2e9c1" />
+ | ![Feed de Postagens] <img width="496" height="855" alt="Captura de tela 2026-07-13 093525" src="https://github.com/user-attachments/assets/5eadfc1c-a541-49d7-b517-64859d2d88bd" />
+ |
 
 > **Nota:** Se você está editando este arquivo no GitHub, você pode simplesmente arrastar as suas capturas de tela para as células da tabela acima para atualizar os links.
 
