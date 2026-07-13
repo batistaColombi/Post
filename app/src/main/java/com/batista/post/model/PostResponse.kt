@@ -1,10 +1,10 @@
 package com.batista.post.model
 
-data class DummyJsonResponse(
-    val posts: List<DummyPost>
+data class PostResponse(
+    val posts: List<PostApi>
 )
 
-data class DummyPost(
+data class PostApi(
     val id: Int,
     val title: String,
     val body: String,

@@ -39,12 +39,16 @@ dependencies {
     implementation(libs.androidx.constraintlayout)
     implementation(libs.androidx.core.ktx)
     implementation(libs.material)
-    implementation("androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2")
-    implementation("androidx.lifecycle:lifecycle-livedata-ktx:2.6.2")
-    implementation("com.squareup.okhttp3:logging-interceptor:4.12.0")
-    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.1")
+    // Retrofit: A biblioteca de rede
     implementation("com.squareup.retrofit2:retrofit:2.11.0")
+    // Gson Converter: O tradutor de JSON para objetos Kotlin
     implementation("com.squareup.retrofit2:converter-gson:2.11.0")
+    // OkHttp Logging: Para conseguirmos ver as mensagens de rede no Logcat
+    implementation("com.squareup.okhttp3:logging-interceptor:4.12.0")
+    
+    implementation("androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.3")
+    implementation("androidx.lifecycle:lifecycle-livedata-ktx:2.8.3")
+    
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.espresso.core)
     androidTestImplementation(libs.androidx.junit)
